@@ -10,10 +10,14 @@ def check_even_odd(n):
     else:
         return "odd"
 
+def flipcoin():
+    return random.choice(255*["heads"] + 255*["tails"] + ["edge"])
 def generate_random_number():
     return random.randint(1, 2**10)
 
 while True:
     num = generate_random_number()
     print(f"{num} is {check_even_odd(num)}")
-    time.sleep(1)
+    time.sleep(.1)
+    print(f"Coin flip result: {flipcoin()}")
+
